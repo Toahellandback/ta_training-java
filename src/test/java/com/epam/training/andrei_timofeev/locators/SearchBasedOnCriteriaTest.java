@@ -1,4 +1,4 @@
-package com.epam.trainig.andrei_timofeev.locators;
+package com.epam.training.andrei_timofeev.locators;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
@@ -14,7 +14,7 @@ import java.time.Duration;
 import java.util.List;
 import java.util.regex.Pattern;
 
-public class SearchBasedOnCriteria {
+public class SearchBasedOnCriteriaTest {
      private WebDriver driver;
      private WebDriverWait wait;
      private WebDriverWait longWait;
