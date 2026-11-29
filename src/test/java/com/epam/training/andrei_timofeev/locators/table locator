@@ -1,0 +1,13 @@
+Element	Locator	Type
+"Accept all" button	By.id("onetrust-accept-btn-handler")	ID
+"Keywords" input	By.name("search")	Name
+"Start Your Search Here" button	By.className("button-body")	ClassName
+Job title heading	By.tagName("h1")	TagName
+"Careers" link	By.linkText("Careers")	LinkText
+"Careers" link	By.partialLinkText("Career")	PartialLinkText
+"Search" button	By.cssSelector("button[name='submit_search_box_button']")	CSS Selector
+First job title link	By.cssSelector("a[data-testid='job-card-link']")	CSS Selector
+Location dropdown value	By.xpath("//div[@data-testid='dropdown-value']")	XPath (relative)
+"Remote" checkbox	By.xpath("//input[@type='checkbox' and @name='vacancy_type-Remote']")	XPath with operators
+Location option	By.xpath("//div[contains(@class,'dropdown__option') and normalize-space(.)='...']")	XPath with functions
+"Remote" label	By.xpath("//input[@name='vacancy_type-Remote']/following-sibling::label")	XPath with axes
