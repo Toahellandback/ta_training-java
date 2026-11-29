@@ -8,6 +8,7 @@ import org.openqa.selenium.*;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.support.ui.ExpectedCondition;
 import org.openqa.selenium.support.ui.ExpectedConditions;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
@@ -27,6 +28,7 @@ public class SearchBasedOnCriteriaTest {
      private final By searchButton = By.cssSelector("button[name='submit_search_box_button']");
      private final By jobTitleLink = By.cssSelector("a[data-testid='job-card-link']");
      private final By jobPageTitle = By.tagName("h1");
+     private final By pageBody = By.tagName("body");
      private final By remoteFilterCheckbox = By.xpath("//input[@type='checkbox' and @name='vacancy_type-Remote']");
      private final By remoteFilterLabel = By.xpath("//input[@name='vacancy_type-Remote']/following-sibling::label");
 
@@ -72,6 +74,9 @@ public class SearchBasedOnCriteriaTest {
 
          wait.until(ExpectedConditions.urlContains("/vacancy/"));
          firstVisible(jobPageTitle);
+
+         String pageText = driver.findElement(pageBody).getText();
+         assertTrue(containsWord(pageText, language), "Job description does not mention " + language);
      }
 
 
