@@ -34,6 +34,15 @@ build/
 
 
 .vscode/
-
-
 .DS_Store
+
+target/
+logs/
+downloads/
+allure-results/
+allure-report/
+.idea/
+*.iml
+*.log
+*.class
+*.jar
